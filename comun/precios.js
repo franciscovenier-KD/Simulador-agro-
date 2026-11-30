@@ -4,10 +4,10 @@
    vigenciaDias = a partir de cuántos días el sitio lo marca como desactualizado.
    No borrar claves: las simulaciones las buscan por nombre. */
 window.PRECIOS = {
-  actualizado: "2026-11-27",
+  actualizado: "2026-11-30",
   items: {
     dolar_mayorista: {
-      nombre: "Dólar mayorista", valor: 1605, unidad: "ARS/USD", fecha: "2026-11-26",
+      nombre: "Dólar mayorista", valor: 1610, unidad: "ARS/USD", fecha: "2026-11-30",
       fuente: "DolarApi (se actualiza en vivo al abrir la página; este valor es el respaldo)",
       url: "https://dolarapi.com/", vigenciaDias: 5
     },
