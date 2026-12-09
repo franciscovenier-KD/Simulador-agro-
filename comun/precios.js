@@ -4,15 +4,15 @@
    vigenciaDias = a partir de cuántos días el sitio lo marca como desactualizado.
    No borrar claves: las simulaciones las buscan por nombre. */
 window.PRECIOS = {
-  actualizado: "2026-12-08",
+  actualizado: "2026-12-09",
   items: {
     dolar_mayorista: {
-      nombre: "Dólar mayorista", valor: 1621, unidad: "ARS/USD", fecha: "2026-12-04",
+      nombre: "Dólar mayorista", valor: 1625, unidad: "ARS/USD", fecha: "2026-12-09",
       fuente: "DolarApi (se actualiza en vivo al abrir la página; este valor es el respaldo)",
       url: "https://dolarapi.com/", vigenciaDias: 5
     },
     maiz_pizarra_rosario: {
-      nombre: "Maíz, pizarra Rosario", valor: 288000, unidad: "ARS/t", fecha: "2026-12-03",
+      nombre: "Maíz, pizarra Rosario", valor: 290000, unidad: "ARS/t", fecha: "2026-12-04",
       fuente: "Cámara Arbitral de Cereales, Bolsa de Comercio de Rosario",
       url: "https://www.cac.bcr.com.ar/es/precios-de-pizarra", vigenciaDias: 7
     },
