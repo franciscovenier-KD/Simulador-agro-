@@ -4,15 +4,15 @@
    vigenciaDias = a partir de cuántos días el sitio lo marca como desactualizado.
    No borrar claves: las simulaciones las buscan por nombre. */
 window.PRECIOS = {
-  actualizado: "2026-12-17",
+  actualizado: "2026-12-18",
   items: {
     dolar_mayorista: {
-      nombre: "Dólar mayorista", valor: 1619, unidad: "ARS/USD", fecha: "2026-12-17",
+      nombre: "Dólar mayorista", valor: 1625, unidad: "ARS/USD", fecha: "2026-12-18",
       fuente: "DolarApi (se actualiza en vivo al abrir la página; este valor es el respaldo)",
       url: "https://dolarapi.com/", vigenciaDias: 5
     },
     maiz_pizarra_rosario: {
-      nombre: "Maíz, pizarra Rosario", valor: 290000, unidad: "ARS/t", fecha: "2026-12-16",
+      nombre: "Maíz, pizarra Rosario", valor: 289800, unidad: "ARS/t", fecha: "2026-12-17",
       fuente: "Cámara Arbitral de Cereales, Bolsa de Comercio de Rosario",
       url: "https://www.cac.bcr.com.ar/es/precios-de-pizarra", vigenciaDias: 7
     },
@@ -23,17 +23,17 @@ window.PRECIOS = {
       vigenciaDias: 30
     },
     novillo_inmag: {
-      nombre: "Novillo, índice INMAG (Cañuelas)", valor: 4063.5, unidad: "ARS/kg vivo", fecha: "2026-12-10",
+      nombre: "Novillo, índice INMAG (Cañuelas)", valor: 3755.34, unidad: "ARS/kg vivo", fecha: "2026-12-16",
       fuente: "Mercado Agroganadero de Cañuelas, vía Agrofy News",
       url: "https://news.agrofy.com.ar/mercado-ganadero", vigenciaDias: 7
     },
     novillito_canuelas: {
-      nombre: "Novillito especial hasta 390 kg (Cañuelas)", valor: 4467.5, unidad: "ARS/kg vivo", fecha: "2026-12-11",
+      nombre: "Novillito especial hasta 390 kg (Cañuelas)", valor: 4369.94, unidad: "ARS/kg vivo", fecha: "2026-12-18",
       fuente: "Mercado Agroganadero de Cañuelas, promedio del remate, vía Agrofy News",
       url: "https://news.agrofy.com.ar/mercado-ganadero", vigenciaDias: 7
     },
     novillito_pesado_canuelas: {
-      nombre: "Novillito especial de más de 390 kg (Cañuelas)", valor: 4315.07, unidad: "ARS/kg vivo", fecha: "2026-12-11",
+      nombre: "Novillito especial de más de 390 kg (Cañuelas)", valor: 4144.03, unidad: "ARS/kg vivo", fecha: "2026-12-18",
       fuente: "Mercado Agroganadero de Cañuelas, promedio del remate, vía Agrofy News",
       url: "https://news.agrofy.com.ar/mercado-ganadero", vigenciaDias: 7
     },
